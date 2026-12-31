@@ -1,10 +1,23 @@
 # EValued Checkout
 
-A single-page bridge that sends shoppers from a product catalog link to the right Etsy listings.
+**A simple checkout bridge for Etsy sellers. It takes shoppers from Facebook and Instagram Shops to the right Etsy listings.**
 
-It is one HTML file with no dependencies, no build step and no server code. Checkout and payment happen on Etsy.
+[![License: MIT](https://img.shields.io/badge/license-MIT-14213D)](LICENSE)
+[![Tests](https://github.com/aprilrosen-ai/evalued-checkout/actions/workflows/test.yml/badge.svg)](https://github.com/aprilrosen-ai/evalued-checkout/actions/workflows/test.yml)
+![Dependencies: none](https://img.shields.io/badge/dependencies-none-7D917A)
 
-Live at [checkout.evalued.net](https://checkout.evalued.net).
+[Live page](https://checkout.evalued.net) · [Report a bug](https://github.com/aprilrosen-ai/evalued-checkout/issues) · [Contribute](CONTRIBUTING.md)
+
+![The checkout page on a computer and a phone, showing two items and a coupon code](preview.png)
+
+## Why it exists
+
+Facebook and Instagram Shops can send a shopper to a checkout link with the products in it. Etsy sellers need somewhere for that link to land. This page reads the link and guides the shopper to the matching Etsy listings.
+
+- **Simple to host:** one HTML file, with no build step, server or dependencies.
+- **Safe by design:** no payment form or login. Payment happens on Etsy.
+- **Works on phones:** the layout fits small screens.
+- **Easy to adapt:** change the shop details and use it for your own Etsy shop.
 
 ## How it works
 
@@ -46,9 +59,27 @@ To try it on your computer, open `index.html` in a browser and add `?products=et
 - Coupon codes are displayed, not applied. The shopper enters the code at Etsy checkout.
 - It does not check whether a listing is active or in stock.
 
+## Tests
+
+The tests run the real code from `index.html`. With Node.js 20 or newer:
+
+```
+node --test
+```
+
+## Project status
+
+This is a young project, first published in December 2026 and used by the [EValued shop](https://www.etsy.com/shop/EValued). The goal is a checkout page that any small Etsy seller can set up without a developer.
+
+Planned next:
+
+- [ ] Move the shop name, colors and links into one settings block
+- [ ] Show product names in place of "Item 1" and "Item 2"
+- [ ] Improve accessibility and add more languages
+
 ## Contributing
 
-Bug reports and pull requests are welcome. For a bug, please include the link you used (without any private information) and what you expected to happen.
+Bug reports, ideas and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). For security problems, see [SECURITY.md](SECURITY.md).
 
 ## License
 
