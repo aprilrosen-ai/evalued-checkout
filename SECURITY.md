@@ -2,7 +2,7 @@
 
 ## Report a problem
 
-Please email [Info@EValued.net](mailto:Info@EValued.net) instead of opening a public issue. Include the link or steps that show the problem.
+Please don't post the details in public. Open an issue that says only that you have a security report, and a maintainer will arrange a private way to share it.
 
 ## How the page protects shoppers
 

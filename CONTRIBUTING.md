@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping improve EValued Checkout. Bug reports, ideas and pull requests are welcome.
+Thank you for helping improve this project. Bug reports, ideas and pull requests are welcome.
 
 ## Report a bug
 

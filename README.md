@@ -1,4 +1,4 @@
-# EValued Checkout
+# Checkout Bridge for Etsy Sellers
 
 **A simple checkout bridge for Etsy sellers. It takes shoppers from Facebook and Instagram Shops to the right Etsy listings.**
 
@@ -6,9 +6,9 @@
 [![Tests](https://github.com/aprilrosen-ai/evalued-checkout/actions/workflows/test.yml/badge.svg)](https://github.com/aprilrosen-ai/evalued-checkout/actions/workflows/test.yml)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-7D917A)
 
-[Live page](https://checkout.evalued.net) · [Report a bug](https://github.com/aprilrosen-ai/evalued-checkout/issues) · [Contribute](CONTRIBUTING.md)
+[Report a bug](https://github.com/aprilrosen-ai/evalued-checkout/issues) · [Contribute](CONTRIBUTING.md)
 
-![The checkout page on a computer and a phone, showing two items and a coupon code](preview.png)
+![The checkout page on a computer and a phone, with a sample shop name, two items and a coupon code](preview.png)
 
 ## Why it exists
 
@@ -28,10 +28,10 @@ The page reads two values from the link:
 | `products` | `etsy_<listing ID>:<quantity>`, separated by commas | `etsy_1234567890:1,etsy_9876543210:2` |
 | `coupon` | Text (optional) | `SAVE10` |
 
-Example link (the listing IDs are placeholders):
+Example link (the domain and listing IDs are placeholders):
 
 ```
-https://checkout.evalued.net/?products=etsy_1234567890:1,etsy_9876543210:2&coupon=SAVE10
+https://checkout.example.com/?products=etsy_1234567890:1,etsy_9876543210:2&coupon=SAVE10
 ```
 
 What the shopper sees depends on the link:
@@ -46,7 +46,7 @@ Listing IDs must be 6 to 14 digits after `etsy_`. Anything else is ignored. A mi
 
 1. Fork or copy this repository.
 2. In `index.html`, change the `SHOP` address to your Etsy shop.
-3. In the same file, replace the EValued name, page title, tagline, colors, email address and shop link with your own.
+3. In the same file, replace the shop name, page title, tagline, colors, email address and shop link with your own.
 4. Put your own domain in `CNAME`, or delete that file if you don't have one.
 5. Publish the files with GitHub Pages or any static web host.
 
@@ -69,7 +69,7 @@ node --test
 
 ## Project status
 
-This is a young project, first published in December 2026 and used by the [EValued shop](https://www.etsy.com/shop/EValued). The goal is a checkout page that any small Etsy seller can set up without a developer.
+This is a young project, first published in December 2026 and used by a live Etsy shop. The goal is a checkout page that any small Etsy seller can set up without a developer.
 
 Planned next:
 
